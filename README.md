@@ -8,7 +8,7 @@ Momentum-aware risk-damping controller using Nesterov Accelerated Gradient look-
 ---
 
 ## Overview
-Conventional trend-following algorithms (such as the 50/200-day Simple Moving Average crossover) rely on lagging indicators, exposing systems to severe drawdowns during abrupt regime shifts. This repository implements the **Nesterov Smart Braking** controller—a mathematical adaptation of **Nesterov Accelerated Gradient (NAG)** look-ahead velocity—designed to dynamically damp exposure when momentum decelerates.
+Conventional trend-following algorithms (such as the 50/200-day Simple Moving Average crossover) rely on lagging indicators, exposing systems to severe drawdowns during abrupt regime shifts. This repository implements the **Nesterov Smart Braking** controller, a mathematical adaptation of **Nesterov Accelerated Gradient (NAG)** look-ahead velocity, designed to dynamically damp exposure when momentum decelerates.
 
 While evaluated on volatile historical Bitcoin (`BTC-USD`, 2020–2024) time-series data, the core objective of this research is **Safety-First AI**: prioritizing system preservation and catastrophic risk mitigation over aggressive, unstable returns.
 
@@ -42,7 +42,7 @@ While evaluated on volatile historical Bitcoin (`BTC-USD`, 2020–2024) time-ser
 ---
 
 ## Repository Structure
-* `nesterov_smart_braking_bot.ipynb` — Complete Python implementation (`NumPy`, `Pandas`, `yfinance`, `Matplotlib`), backtesting pipeline, equity curve analysis, and drawdown evaluation.
+* `nesterov_smart_braking_bot.ipynb`: Complete Python implementation (`NumPy`, `Pandas`, `yfinance`, `Matplotlib`), backtesting pipeline, equity curve analysis, and drawdown evaluation.
 
 ## How to Run
 ```bash
