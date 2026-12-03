@@ -37,7 +37,7 @@ While evaluated on volatile historical Bitcoin (`BTC-USD`, 2020–2024) time-ser
 
 ### Key Takeaways & Future Work
 * **Catastrophic Risk Mitigation:** Look-ahead velocity damping successfully prevented whipsawing and cut maximum drawdown by **69%**.
-* **Next Research Direction:** Replacing fixed damping hyperparameters ($\mu, \eta, \alpha$) with **Reinforcement Learning / Bayesian Optimization** and extending Safety-First sequential decision models to **low-resource emergency healthcare routing and triage**.
+* **Next Research Direction:** Replacing fixed damping hyperparameters ($\mu, \eta, \alpha$) with **Reinforcement Learning / Bayesian Optimization** and extending Safety-First sequential decision models to **low-resource emergency healthcare routing and triage, other sectors inclusive**.
 
 ---
 
